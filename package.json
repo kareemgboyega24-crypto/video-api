@@ -1,0 +1,17 @@
+{
+  "name": "video-api",
+  "version": "1.0.0",
+  "description": "COM769 Coursework 2 - Video sharing API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "@azure/cosmos": "^4.1.1",
+    "@azure/storage-blob": "^12.24.0",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.1"
+  }
+}
